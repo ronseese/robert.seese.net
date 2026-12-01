@@ -1,0 +1,396 @@
+﻿body {
+	background: #fff url("catalog3a/images/smbkgnd.jpg") no-repeat bottom right;
+    font: 0.9em verdana, geneva, arial, helvetica, sans-serif;
+    padding: 1em;
+    background-color:#CFCFD7;
+    color:red;
+    background-image: url(images/bkgrnd.jpg);
+    background-repeat: repeat-x;
+ }
+
+h1, h2, p {
+	font-family: Arial, Helvetica, sans-serif;
+    }
+
+h1 {
+	font-size: 120%;
+	text-align: center;
+	font-weight: bold;
+	color: #FF6600;
+	
+	
+   }
+
+h2 {
+	font-size: 110%;
+	color: #5e7630;
+	text-transform: capitalize;
+	border-bottom-color: #5e7630;
+	border-bottom-style: solid;
+	border-bottom-width: 2px;
+   }
+
+p {
+	font-size: 95%;
+	line-height: 115%;
+	margin: 10px 0;
+	padding: 0;
+  }
+
+hr {
+	text-align: left;
+   }
+
+ul {
+	list-style: none;
+	margin-left: 0px;
+	padding-left: 0px;
+	
+   }
+
+li > ul {
+	
+	margin-left: 10px;
+	padding-left: 10px;
+   }
+
+dt {
+	font-weight:bold;
+   }
+
+dd {
+	font-style:italic;
+   }
+
+
+a:link {
+	font-weight: bold;
+	color: blue;
+	text-decoration: underline;
+	padding-left: 3px;
+	padding-right: 3px;
+   }
+
+a:visited {
+	font-weight: bold;
+	color: #ff0000;
+	text-decoration: underline;
+	padding-left: 3px;
+	padding-right: 3px;
+}
+
+a:hover {
+	color: #000;
+	background-color: #99829a;
+	text-decoration: underline;
+   }
+
+a:active {
+	background-color: blue;	
+   }
+#mainnav a {
+  display: block;
+  color: black;
+  text-decoration: none;
+}
+
+#mainnav {
+	font-size: 90%;
+   }
+
+#mainnav ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	padding-top: 1em;
+   }
+
+#mainnav li {
+  display:inline;
+  border: black solid 1px;
+  float: left;
+  width: 7em;
+  background-color: #00AAAA;
+  color: white;
+  text-align: center;
+}
+#mainnav li ul {
+  display: none;
+  border: black solid 1px;
+  float: left;
+  width: 7em;
+  background-color: #00AAAA;
+  color: white;
+  text-align: center;
+
+}
+
+#mainnav a:link, mainnav a:visited {
+  margin-right: 0.2em;
+  padding: 0.2em 0.6em 0.2em 0.6em;
+  color: white;
+  font-weight: bold;
+  background-color: #00AAAA;
+  text-decoration: none;
+  border-top: 1px solid #FFFFFF;
+  border-left: 1px solid #FFFFFF;
+  border-bottom: 1px solid #717171;
+  border-right: 1px solid #717171;
+
+   }
+   
+#mainnav a:hover {
+	border-top: 1px solid #717171;
+  border-left: 1px solid #717171;
+  border-bottom: 1px solid #FFFFFF;
+  border-right: 1px solid #FFFFFF;
+  background-color: blue;
+
+}
+#mainnav li:hover  ul {
+  display: block;
+}
+
+#mainnav li li li {
+  margin-left: -1em;
+}
+* html #mainnav a {
+  width: 100%;
+}
+
+#homepage #homepagelink, #factspage #factspagelink, #parklistpage #parklistpagelink, 
+#regionspage #regionspagelink, #glossarypage #glossarypagelink, #contactpage #contactpagelink {
+   	background: url("catalog3a/images/currentrightedge.gif") no-repeat top right;
+   }
+
+#homepage #homepagelink a, #factspage #factspagelink a, #parklistpage #parklistpagelink a, 
+#regionspage #regionspagelink a, #glossarypage #glossarypagelink a, #contactpage #contactpagelink a {
+	background: url("catalog3a/images/currentleftedge.gif") no-repeat top left;
+	color: #000;
+   } 
+
+.parkname {
+	font-weight: bold;
+	color: #5e7630;
+   }
+
+#container {
+	margin-left: auto;
+	margin-right: auto;
+	min-width: 500px;
+	max-width: 600px;
+   }
+
+#header p {
+	margin: 0;
+	text-indent: 0;
+   }
+
+#maincol p {
+	text-indent: 15px;
+   }
+
+#maincol p:first-letter {
+	font-weight: bold;
+	font-size: 200%;
+	color: #5e7630;
+   }
+
+#maincol p:first-line {
+	font-weight: bold;
+   }
+
+#header p:first-child {
+	margin-bottom: 10px;
+   }
+
+
+#maincol {
+	width: 395px;
+	float:left;
+	margin-right: 5px;
+	margin-left: 105px;
+}
+
+#sidebar {
+	width:370px;
+	float:left;
+	margin-left: 0;
+	background-color: #99829a;
+	color: #FFFFFF;
+	text-align: left;
+
+}
+
+#footer {
+	clear: both;
+	font-size: 80%;
+	color: #333;
+	/*font-style: italic;*/
+	border-top: 1px solid #ccc;
+	text-align:center;
+}
+
+#features h2 {
+	font-size: 100%;
+}
+
+#features {
+	
+    width: 100px;
+	position:absolute;
+	top: 300px;
+	left: 10px;
+}
+
+#features a {
+	font-weight:normal;
+	color: #000;
+	text-decoration: underline;
+	font-size: 85%;
+}	
+
+/*#factcontainer {
+	position: relative;
+}
+
+#factlist {
+	width: 400px;
+	position: absolute;
+	top: 150px;
+	left: 30px;
+}*/
+
+#internalnav {
+	font-family: Arial, Helvetica, sans-serif;
+	text-align: justify;
+   }
+
+#internalnav a {
+	white-space: nowrap;
+   }
+
+#content h1 {
+	text-indent: -9999px;
+	height: 100px;
+	border: none;
+	margin-top: 37px;
+   }
+
+#homepage #content h1 {
+	background: url("catalog3a/images/indexheader.jpg") no-repeat top left;
+  }
+
+
+#factspage #content h1 {
+	background: url("catalog3a/images/factsheader.jpg") no-repeat top left;
+  }
+
+#parklistpage #content h1 {
+	background: url("catalog3a/images/parklistheader.jpg") no-repeat top left;
+}
+
+#glossarypage #content h1 {
+	background: url("catalog3a/images/glossaryheader.jpg") no-repeat top left;
+}
+
+#contactpage #content h1 {
+	background: url("catalog3a/images/contactheader.jpg") no-repeat top left;
+  }
+
+#aboutuspage #content h1 {
+	background: url("catalog3a/images/aboutheader.jpg") no-repeat top left;
+  }
+
+#regionspage #content h1 {
+	background: url("catalog3a/images/regionsheader.jpg") no-repeat top left;
+  }
+
+#visitorspage #content h1 {
+	background: url("catalog3a/images/visitorsheader.jpg") no-repeat top left;
+  }
+
+#privacypage #content h1 {
+	background: url("catalog3a/images/privacyheader.jpg") no-repeat top left;
+  }
+
+fieldset {
+	padding: 10px;
+  }
+
+legend {
+	font-family:Arial, Helvetica, sans-serif;
+	color:#5e7630;
+  }
+
+fieldset fieldset legend {
+	color: #000;
+	font-size: 90%;
+  }
+
+label {
+	font-family: Arial, Helvetica, sans-serif;
+  }
+
+#skipnav {
+	margin-bottom: 10px;
+  }
+
+#skipnav a {
+	font-size: x-small;
+	font-family: Arial;
+  }
+
+address {
+	font-style: normal;
+  }
+	
+table {
+	border: 2px solid #5e7630;
+	border-collapse: collapse;
+   }
+
+th {
+	background-color: #ccc;
+	border: 1px dashed #5e7630;
+	padding: 5px;
+   }
+
+td {
+	border: 1px solid #000;
+	padding: 5px;
+   }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

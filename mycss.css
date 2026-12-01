@@ -1,0 +1,101 @@
+﻿#main_footer {
+  clear: both;
+  text-align: center;
+  padding: 20px;
+  border-top: 2px solid #999999;
+}
+
+
+#wrapper {
+  width: 960px;
+  margin: 15px auto;
+  text-align: left;
+}
+
+article {
+  background: #FFFBCC;
+  border: 1px solid #999999;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+article footer {
+  text-align: right;
+}
+time {
+  color: #999999;
+}
+figcaption {
+  font: italic 14px verdana, sans-serif;
+}
+
+#wrapper{
+  max-width: 960px;
+  margin: 15px 0px;
+
+  display: -moz-box;
+  display: -webkit-box;
+
+  -moz-box-orient: vertical;
+  -webkit-box-orient: vertical;
+
+  -moz-box-flex: 1;
+  -webkit-box-flex: 1;
+}
+
+
+#main_section {
+  -moz-box-flex: 1;
+  -webkit-box-flex: 1;
+
+  margin: 20px;
+}
+#main_aside {
+  width: 220px;
+  margin: 20px 0px;
+  padding: 20px;
+  background: #CCCCCC;
+}
+
+
+#parentbox {
+  display: box;
+}
+
+#parentbox {
+  display: box;
+  box-orient: horizontal;
+  width: 600px;
+  height: 200px;
+  box-align: center;
+}
+#box-1{
+  height: 100px;
+  box-flex: 1;
+}
+#box-2{
+  height: 100px;
+  box-flex: 1;
+}
+#box-3{
+  height: 100px;
+  box-flex: 1;
+}
+#box-4{
+  height: 100px;
+  box-flex: 1;
+}
+
+
+#wrapper{
+  max-width: 960px;
+  margin: 15px 0px;
+
+  display: -moz-box;
+  display: -webkit-box;
+
+  -moz-box-orient: vertical;
+  -webkit-box-orient: vertical;
+
+  -moz-box-flex: 1;
+  -webkit-box-flex: 1;
+}

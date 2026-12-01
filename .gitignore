@@ -1,0 +1,9 @@
+/archive/
+Thumbs.db
+*.ppk
+*.pem
+*.key
+*.suo
+*.user
+*.pubxml
+.env*

@@ -1,0 +1,27 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html lang="en" dir="ltr" xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<meta http-equiv="content-type" content="text/xml; charset=utf-8" />
+
+		<title></title>
+<script type="text/javascript" src="http://ecn.dev.virtualearth.net/mapcontrol/mapcontrol.ashx?v=6.2"></script>
+<script type="text/javascript" src="http://ajax.microsoft.com/ajax/jquery/jquery-1.4.2.min.js"></script>
+	
+<script type="text/javascript">
+$(document).ready(function() {
+// Want to learn more about how this code works?
+// Visit http://msdn.microsoft.com/en-us/library/bb412546(v=MSDN.10).aspx
+var myBingMap = new VEMap("theMap");
+myBingMap.LoadMap();
+myBingMap.SetMapStyle(VEMapStyle.Road);
+myBingMap.SetCenterAndZoom(new VELatLong(parseFloat("31.88530824366578"),parseFloat("-110.9947617352009")),parseInt("19"));
+
+
+})
+</script>
+	</head>
+	<body>
+	<div id="theMap" style="position: relative"></div>	
+	</body>
+</html>
